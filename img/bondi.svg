@@ -1,0 +1,25 @@
+<svg width="320" height="140" viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Gradient for text -->
+  <defs>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b4f9c"></stop>
+      <stop offset="100%" stop-color="#1e2f6f"></stop>
+    </linearGradient>
+
+    <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19b5d8"></stop>
+      <stop offset="100%" stop-color="#0d7fa3"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Text -->
+  <text x="20" y="85" font-family="Georgia, serif" font-size="72" font-style="italic" fill="url(#textGradient)">
+    Bondi
+  </text>
+
+  <!-- Underline wave -->
+  <path d="M25 95 Q120 120 210 95" stroke="#1e2f6f" stroke-width="6" fill="none" stroke-linecap="round"></path>
+
+  <!-- Heart shape -->
+  </svg>
